@@ -1,0 +1,5 @@
+pymupdf>=1.4.0
+rdkit>=2023.03
+openai>=1.0.0
+rich>=13.0.0
+Pillow>=9.0.0

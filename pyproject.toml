@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chemmind-agent"
+version = "0.2.0"
+description = "AI-powered computational chemistry assistant — Literature -> Simulation -> Analysis -> Optimization"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "ChemMind Contributors"}
+]
+keywords = ["chemistry", "cheminformatics", "rdkit", "llm", "computational-chemistry", "molecular-simulation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "rdkit>=2023.03",
+    "rich>=13.0.0",
+    "Pillow>=9.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+pdf = ["pymupdf>=1.4.0"]
+openai = ["openai>=1.0.0"]
+anthropic = ["anthropic>=0.30.0"]
+ollama = ["ollama>=0.3.0"]
+web = ["streamlit>=1.28.0"]
+all = ["chemmind-agent[pdf,openai,anthropic,ollama,web]"]
+
+[project.scripts]
+chemmind = "chemmind.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/chemind/chemmind-agent"
+Issues = "https://github.com/chemind/chemmind-agent/issues"
+
+[tool.setuptools.packages.find]
+include = ["chemmind*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py39"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

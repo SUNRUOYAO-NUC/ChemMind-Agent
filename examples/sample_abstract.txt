@@ -1,0 +1,13 @@
+Suzuki–Miyaura Cross-Coupling of 4-Bromobenzaldehyde with Phenylboronic Acid
+
+A mixture of 4-bromobenzaldehyde (1.0 mmol, 185 mg), phenylboronic acid
+(1.2 mmol, 146 mg), Pd(PPh3)4 (2 mol%, 23 mg), and K2CO3 (2.0 mmol, 276 mg)
+in THF/H2O (4:1, 5 mL) was stirred at 80 °C under N2 atmosphere for 12 h.
+After cooling to room temperature, the reaction mixture was extracted with
+EtOAc (3 × 10 mL), washed with brine, dried over Na2SO4, and concentrated
+under reduced pressure. The crude product was purified by silica gel column
+chromatography (hexane/EtOAc = 10:1) to afford 4-formylbiphenyl as a white
+solid (182 mg, 85% yield).
+
+1H NMR (400 MHz, CDCl3): δ 10.07 (s, 1H), 7.96 (d, J = 8.2 Hz, 2H),
+7.72–7.68 (m, 2H), 7.63 (d, J = 8.2 Hz, 2H), 7.52–7.41 (m, 3H).
